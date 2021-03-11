@@ -1,4 +1,4 @@
 Welcome to the QuanLyKho wiki!
 
 Link ER Diagram:
-https://lucid.app/lucidchart/cbccc1b2-d2ad-4902-859c-b399c9d092af/edit?beaconFlowId=4577DD70C9238220&page=0_0#
+https://lucid.app/lucidchart/invitations/accept/56c2211f-6d80-4052-bd7d-9c220f976778
